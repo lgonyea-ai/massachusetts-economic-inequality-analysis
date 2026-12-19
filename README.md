@@ -18,7 +18,7 @@ The project uses Microsoft Excel for data preparation and Microsoft Power BI for
 
 The Power BI dashboard combines county-level data to provide a comparative overview of socioeconomic conditions across Massachusetts.
 
-![Massachusetts Economic Inequality Dashboard](Dashboard/dashboard_screenshot.png)
+![Massachusetts Economic Inequality Dashboard](dashboard_screenshot.png)
 
 The dashboard includes:
 
