@@ -132,9 +132,9 @@ massachusetts-economic-inequality-analysis/
 ├── README.md
 │
 ├── Data/
-│   ├── poverty_data.csv
-│   ├── unemployment_data.csv
-│   ├── education_data.csv
+│   ├── poverty_data.xlsx
+│   ├── unemployment_data.xlsx
+│   ├── education_data.xlsx
 │   └── cleaned_massachusetts_data.xlsx
 │
 ├── Dashboard/
